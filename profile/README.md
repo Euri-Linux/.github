@@ -14,14 +14,14 @@ Uses picture + prefers-color-scheme for light/dark aware header banner
 
 ---
 
-## 🔵 What's back
+## 🔵 The lineage continues
 
-- The **Antergos name** and **logo**
+- The **Antergos name** and **logo** — carried forward with Dustin's blessing
 - The **Calamares installer** — mature, upstream-supported, online mode (BYODE script for bare-system offline installs)
-- The spirit of an Arch Linux live environment that just works
+- A modern Arch-like live environment that just works
 - **Community-driven development** — contributions welcome
 
-## 🟢 What's new or changed
+## 🟢 What makes NeXT its own
 
 - **Artix Linux** base with **Dinit** (switchable via changing-init.md) instead of Arch/systemd
 - **Calamares** as the primary installer — online (netinstall with multiple DEs) + BYODE offline script
@@ -31,11 +31,9 @@ Uses picture + prefers-color-scheme for light/dark aware header banner
 - **Antergos branding** throughout — about dialog, installer theme, default branding fallback
 - **Antergos Layan theme** — Kvantum, SDDM, GRUB theme, plasma plasmoids, Konsole, Yakuake skin
 
-## 🟡 What's not coming back
+## 🟡 Not a museum piece
 
-❌ 1:1 replica of the original ISO — ❌ Cnchi (retired — too unstable to maintain) — ❌ Unmaintainable packages — ❌ Outdated design choices — ❌ The old GTK3 Cnchi — ❌ systemd — ❌ Anything that belongs in a different era
-
-If you came looking for a museum piece, you're in the wrong place. This is forward, not backward.
+This isn't a 1:1 replica of the 2019 ISO. Cnchi is retired (too unstable to maintain), outdated design choices and unmaintainable packages are gone, and systemd stays out. The past informs, it doesn't confine.
 
 ## 🐧 Why not systemd?
 
@@ -52,29 +50,12 @@ Antergos NeXT uses Dinit — it's lightweight, fast, and stays out of the way. A
 | [**cnchi-next**](https://github.com/Antergos-NeXT/cnchi-next) | Graphical installer for Arch Linux — GTK4 fork (unmaintained, kept for reference) |
 | [**antergos-welcome**](https://github.com/Antergos-NeXT/antergos-welcome) | Welcome screen for Antergos NeXT live ISO |
 
-### Package list
-
-| Package | Type |
-|---------|------|
-| `calamares` | Universal installer (upstream, packaged as-is) |
-| `calamares-branding-antergos-next` | Calamares theme |
-| `antergos-next-keyring` | GPG keyring |
-| `antergos-next-mirrorlist` | Mirror config |
-| `antergos-next-desktop-settings` | GTK/Plasma theme defaults |
-| `antergos-plasma-theme` | Plasma desktop theme (dark), look-and-feel, splash screen |
-| `antergos-sddm-theme` | SDDM login theme with built-in background |
-| `antergos-wallpapers` | Desktop wallpapers |
-| `yay` | AUR helper |
-| `downgrade` | Package downgrade tool |
-| `antergos-layan-theme` | Layan theme suite (Kvantum, SDDM, plasmoids, Konsole, Yakuake) |
-| `antergos-grub-theme` | GRUB theme (Layan, 75 distro icons, Antergos wallpaper) |
-
 ---
 
 <details>
 <summary><b>📜 Fun fact — the name saga</b></summary>
 
-This project launched as **Antergos NeXT** — a direct nod to the original. After a request from a former team member (who was not Dustin), it was temporarily renamed to **Pulsar Linux** to avoid legal headache. But when Dustin Falgout — one of the three original Antergos developers — heard about it, he gave his explicit blessing to use the Antergos name:
+This project launched as **Antergos NeXT** — a direct nod to the original. After a request from a former team member (who was not Dustin), it was temporarily renamed to **Pulsar Linux** to avoid legal headache. But when Dustin Falgout — one of the three original Antergos developers — heard about it, he gave his explicit blessing for this technical successor to use the Antergos name:
 
 > *"I think it's fine so long as it's clear that your project is your own and not affiliated with the original. Have fun!"*
 
@@ -85,7 +66,7 @@ This project launched as **Antergos NeXT** — a direct nod to the original. Aft
 <details>
 <summary><b>🔧 Technical details</b></summary>
 
-- **Base**: Artix Linux with Dinit (default + only init)
+- **Base**: Artix Linux with Dinit
 - **ISO build**: `buildiso` (artools) with custom pacman config and package overlay
 - **Installer**: Calamares (Qt6, C++, online netinstall with multiple DEs)
 - **Desktop**: KDE Plasma (default)
@@ -101,7 +82,7 @@ This project launched as **Antergos NeXT** — a direct nod to the original. Aft
 
 ---
 
-## This project is **not affiliated with, endorsed by, or connected to** the original Antergos project or its developers. It is an independent effort built upon the legacy of Antergos, not a sanctioned continuation.
+## This is a **technical successor** to Antergos — an independent effort carrying the name and logo forward with Dustin Falgout's blessing. It is **not affiliated with, endorsed by, or connected to** the original Antergos project or its developers, and it is not a sanctioned continuation of it.
 
 ---
 

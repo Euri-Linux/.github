@@ -56,7 +56,7 @@
   </g>
 
   <text x="360" y="120" text-anchor="middle" font-family="monospace" font-size="15" fill="#374151" opacity="0">
-    Not just a revival — a modernization.
+    A technical successor — not a revival.
     <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="1.3s" fill="freeze"/>
     <animate attributeName="y" from="130" to="120" dur="0.8s" begin="1.3s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
   </text>
