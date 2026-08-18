@@ -74,7 +74,7 @@ This project launched as **Antergos NeXT** — a direct nod to the original. Aft
 - **Boot**: GRUB (BIOS + UEFI)
 - **Packaging**: All custom packages built via GitHub Actions, hosted on gh-pages
 - **Repo layout**: Flat URL (`https://antergos-next.github.io/antergos-packages/`) — no arch subdirectory
-- **Signing**: Commits GPG-signed with `F1D8F02C5E929F3FE0424EE897F813D238CF0DBB`. Packages unsigned by design — avoids Manjaro-style GPG expiry lockouts on `pacman -Syu`.
+- **Signing**: Commits GPG-signed with the maintainer key `F1D8F02C5E929F3FE0424EE897F813D238CF0DBB`. Repo DB signed with the dedicated packaging key `AA644A095D2AF5F950FADB57C51BFE8D3A985236` — shipped via the `antergos-next-keyring` package. Clients use `SigLevel = DatabaseRequired PackageOptional`.
 - **Easter egg**: the synthwave wallpaper
 - **Maintainer**: Solo (Michał), recovering from ankle injury — updates may be slow
 
