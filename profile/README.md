@@ -14,6 +14,100 @@ Uses picture + prefers-color-scheme for light/dark aware header banner
 
 ---
 
+# ANTERGOS‑NEXT INFRASTRUCTURE MIGRATION NOTICE  
+**Planned Change — Effective Upon Completion of Migration**
+
+The Antergos‑NeXT project is preparing a full migration from GitHub to our new self‑hosted Gitea forge.  
+This follows upstream direction: Artix Linux uses Gitea as its official forge, and Antergos‑NeXT will align with that standard.
+
+All active development, CI/CD, ISO tooling, and package work will move to our NAS‑backed Gitea infrastructure once the migration is finalized.
+
+This notice explains what will change, what will remain, and how contributors should prepare.
+
+---
+
+## Summary of Planned Changes
+- All development will move to the new Gitea forge.  
+- All existing GitHub repositories will be archived after migration.  
+- The GitHub organization will remain online, but will transition into a **bug‑tracker‑only** org.  
+- A new repository named **bug-tracker** will be created on GitHub for users who prefer GitHub or follow upstream policies.  
+- All code, pipelines, and releases will live on the self‑hosted forge.
+
+---
+
+## Why Gitea?
+Antergos‑NeXT follows upstream direction.  
+Artix Linux uses Gitea as its official forge, and we will maintain compatibility with upstream workflows, tooling, and contributor expectations.
+
+Gitea provides:
+- Full control over infrastructure  
+- Faster CI/CD execution  
+- Custom theming and branding  
+- Integrated package and ISO pipelines  
+- A unified backend for ArchWeb and repo metadata  
+
+---
+
+## New Official Forge (Active Development)
+All development will occur at:
+
+**https://antergos-nas.taild4360b.ts.net**
+
+This includes:
+- Source code  
+- Issues (primary tracker on Gitea)  
+- Pull requests  
+- Releases  
+- ISO build pipelines  
+- Package metadata  
+- CI/CD logs  
+
+---
+
+## GitHub Organization Status (Future State)
+The GitHub org will remain online, but its role will change after migration.
+
+### What will remain:
+- The organization itself  
+- A new repository named **bug-tracker**  
+- Archived historical repositories  
+- Public visibility for users who prefer GitHub  
+
+### What will change:
+- All existing repositories will be archived  
+- No new development will occur on GitHub  
+- GitHub will become a **secondary issue tracker** only  
+- Users who dislike Gitea may continue filing issues on GitHub
+
+---
+
+## Contributor Instructions
+Once migration is complete:
+
+1. Update your Git remotes:
+   ```bash
+   git remote set-url origin https://antergos-nas.taild4360b.ts.net/Antergos-NeXT/<repo>
+   ```
+
+2. File issues on the new forge unless you specifically need GitHub.
+
+3. Re‑open any active issues or PRs on the new platform.
+
+---
+
+## Notes
+- CI/CD runners are already operational on the new infrastructure.    
+- Package repository exposure via Funnel is being tested.  
+- ISO build pipelines will run on NAS hardware for improved performance.
+
+---
+
+## Closing Statement
+This migration will align Antergos‑NeXT with upstream standards while preserving GitHub as a fallback for users who prefer it.  
+The project’s future development will be fully independent and self‑hosted.
+
+**— Antergos‑NeXT Maintainer Team**
+
 ## 🔵 The lineage continues
 
 - The **Antergos name** and **logo** — carried forward with Dustin's blessing
