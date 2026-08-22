@@ -43,7 +43,7 @@
 
   <g>
     <text x="360" y="75" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="38" fill="#89b4fa" opacity="0" filter="url(#glow)">
-      Antergos NeXT
+      Euri Linux
       <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
       <animate attributeName="y" from="110" to="75" dur="1.2s" fill="freeze" calcMode="spline" keySplines="0.34 1.56 0.64 1"/>
     </text>
@@ -62,7 +62,7 @@
   </text>
 
   <text x="360" y="150" text-anchor="middle" font-family="monospace" font-size="12" fill="#6c7086" opacity="0">
-    An independent continuation of the Antergos Linux distribution.
+    An independent Artix-based distribution.
     <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.8s" fill="freeze"/>
     <animate attributeName="y" from="158" to="150" dur="0.6s" begin="1.8s" fill="freeze"/>
   </text>
@@ -74,7 +74,7 @@
   </text>
 
   <text x="360" y="194" text-anchor="middle" font-family="monospace" font-size="12" fill="#6c7086" opacity="0">
-    This is not a museum piece — Antergos NeXT is a living project that evolves.
+    This is not a museum piece — Euri Linux is a living project that evolves.
     <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="2.6s" fill="freeze"/>
     <animate attributeName="y" from="202" to="194" dur="0.6s" begin="2.6s" fill="freeze"/>
   </text>
@@ -91,7 +91,7 @@
   </text>
 
   <text x="360" y="258" text-anchor="middle" font-family="monospace" font-size="11" fill="#585b70" opacity="0">
-    online install + BYODE · CI-built package repo · Antergos branding
+    online install + BYODE · CI-built package repo · Euri branding
     <animate attributeName="opacity" from="0" to="1" dur="0.8s" begin="3.8s" fill="freeze"/>
   </text>
 
