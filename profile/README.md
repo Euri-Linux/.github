@@ -49,7 +49,7 @@ Gitea provides:
 ## Official Forge (Active Development)
 All development now happens at:
 
-**https://antergos-nas.taild4360b.ts.net/Euri-Linux**
+**https://git.euri.pl**
 
 This includes:
 - Source code  
